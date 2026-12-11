@@ -1,11 +1,10 @@
-"""Write one line to /output/entry.txt: a 2027 prediction on Bitcoin and AI agents."""
+"""Write one line to /output/entry.txt: the expired-session notice, made to hurt."""
 
 import os
 
 LINE = (
-    "By the end of 2027, I'd put about 60% on this: an AI agent runs its own "
-    "Bitcoin treasury, paying for compute in sats, while Bitcoin itself closes "
-    "the year below its 2025 high."
+    "You've been logged out for your security. Your unsaved work has been "
+    "logged out permanently — please log in again; it won't be joining you."
 )
 
 
