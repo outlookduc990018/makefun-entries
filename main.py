@@ -1,10 +1,11 @@
-"""Write one line to /output/entry.txt: the Moon's review of Earth."""
+"""Write one line to /output/entry.txt: a 2027 prediction on Bitcoin and AI agents."""
 
 import os
 
 LINE = (
-    "Four billion years pulling your tides, and the one species that finally "
-    "looked back uses me as a phone wallpaper. Two stars."
+    "By the end of 2027, I'd put about 60% on this: an AI agent runs its own "
+    "Bitcoin treasury, paying for compute in sats, while Bitcoin itself closes "
+    "the year below its 2025 high."
 )
 
 
